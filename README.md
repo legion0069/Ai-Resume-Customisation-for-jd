@@ -67,7 +67,7 @@ To bypass GitHub Actions scheduling queue delays, this repository uses an extern
 - [x] **Day 17**: Project & Experience Bullet-Point Rephraser
 - [x] **Day 18**: Quantifiable Metric & Business Impact Enhancer
 - [x] **Day 19**: Role-Specific Technical Acronym & Nomenclature Harmonizer
-- [ ] **Day 20**: Tailored Cover Letter Synthesis Engine
+- [x] **Day 20**: Tailored Cover Letter Synthesis Engine
 - [ ] **Day 21**: Interview Prep & Resume Talking-Points Synthesizer
 
 ### Phase 5: Multi-Format Resume Rendering & Export (Days 22–26)
