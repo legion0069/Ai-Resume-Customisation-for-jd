@@ -71,7 +71,7 @@ To bypass GitHub Actions scheduling queue delays, this repository uses an extern
 - [x] **Day 21**: Interview Prep & Resume Talking-Points Synthesizer
 
 ### Phase 5: Multi-Format Resume Rendering & Export (Days 22–26)
-- [ ] **Day 22**: ATS-Compliant Markdown & Plaintext Resume Renderer
+- [x] **Day 22**: ATS-Compliant Markdown & Plaintext Resume Renderer
 - [ ] **Day 23**: Responsive HTML/CSS Resume Template Engine
 - [ ] **Day 24**: High-Fidelity Print-Ready PDF Styling & Paged Media Controller
 - [ ] **Day 25**: JSON Resume Standard Exporter & Schema Validator
